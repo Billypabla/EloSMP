@@ -1,0 +1,28 @@
+name: EloSMP
+version: '1.0.0'
+main: me.elosmp.EloSMP
+api-version: '1.21.11'
+description: ELO, death penalties, and upgrade progression for EloSMP.
+
+commands:
+  elo:
+    description: View your ELO or check the leaderboard.
+    usage: /elo [top]
+    aliases: [rating]
+  eloadmin:
+    description: Manage player ELO.
+    usage: /eloadmin <give|take|set> <player> <amount> | upgrade <player> <hearts|potions|storage> <level> | reload
+    permission: elosmp.admin
+  eloshop:
+    description: Open the ELO upgrade shop.
+    usage: /eloshop
+    aliases: [elos, upgrades]
+  elovault:
+    description: Open your purchased extra storage.
+    usage: /elovault
+    aliases: [vault]
+
+permissions:
+  elosmp.admin:
+    description: Allows administration of player ELO.
+    default: op
